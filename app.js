@@ -36,7 +36,7 @@ searchBtn.addEventListener("click", async () => {
     <div class="result-header">
       <img src="https:${weather.current.condition.icon}" alt="${weather.current.condition.text}" />
       <div>
-        <p class="result-city">${weather.location.name.country}</p>
+        <p class="result-city">${weather.location.name.}</p>
         <p class="result-condition">${weather.current.condition.text}</p>
       </div>
     </div>
